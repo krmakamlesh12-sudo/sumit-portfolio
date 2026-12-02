@@ -1,0 +1,160 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sumit Vishwakarma — Python Full Stack Developer specializing in Django web development.">
+  <meta name="theme-color" content="#09090d">
+  <title>Sumit Vishwakarma | Python Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+  <script defer src="{% static 'js/main.js' %}"></script>
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Sumit home">S<span>.</span>V</a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><i></i><i></i></button>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+      <a href="#education">Education</a><a href="#services">Services</a>
+      <a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      <div class="hero-copy">
+        <div class="eyebrow reveal"><span class="status-dot"></span> AVAILABLE FOR OPPORTUNITIES <span class="eyebrow-line"></span> INDIA</div>
+        <p class="hero-kicker reveal">PYTHON FULL STACK DEVELOPER <span>© 2026</span></p>
+        <h1 class="hero-title reveal">I BUILD<br><span class="outline-text">DIGITAL</span><br>EXPERIENCES<span class="accent">.</span></h1>
+        <p class="hero-description reveal">I'm <strong>Sumit Vishwakarma</strong> — a Python Full Stack Developer focused on building clean, useful and thoughtful web experiences with Django.</p>
+        <div class="hero-actions reveal">
+          <a class="button button-primary" href="#projects">Explore projects <span>↘</span></a>
+          <a class="button button-ghost" href="#contact">Get in touch <span>↗</span></a>
+        </div>
+        <div class="hero-meta reveal"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 / 08</span></div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="visual-frame">
+          <div class="frame-top"><span>SV / DEVELOPER</span><span>BHOPAL, IN</span></div>
+          <img src="{% static 'images/profile-placeholder.png' %}" alt="Replace this graphic with Sumit's professional portrait">
+          <div class="visual-stamp">CODE<br><b>WITH</b><br>INTENT<span>✳</span></div>
+          <div class="frame-bottom"><span>PYTHON · DJANGO</span><span>BUILD / 001</span></div>
+        </div>
+        <div class="floating-tag tag-top">BACKEND<br><b>THINKER</b></div>
+        <div class="floating-tag tag-bottom"><span class="status-dot"></span> OPEN TO BUILD</div>
+        <div class="visual-cross cross-one">+</div><div class="visual-cross cross-two">+</div>
+      </div>
+      <div class="hero-bottom"><span>PORTFOLIO — 2026</span><span>DESIGNING / DEVELOPING / LEARNING</span><span>SCROLL ↓</span></div>
+    </section>
+
+    <section class="about section-shell section-pad" id="about">
+      <div class="section-heading reveal"><span class="section-index">01 / ABOUT</span><span class="section-rule"></span><span class="section-note">A LITTLE INTRODUCTION</span></div>
+      <div class="about-grid">
+        <h2 class="section-title reveal">Curious mind.<br><span class="muted-title">Builder's mindset.</span></h2>
+        <div class="about-copy reveal">
+          <p class="lead">I enjoy turning ideas into functional digital products — from the first line of Python to the final responsive interface.</p>
+          <p>My focus is Python Full Stack Development, especially Django-powered web applications. I like understanding how things work, writing structured code and creating interfaces that feel simple to use.</p>
+          <p>I'm continuously learning, building projects and improving my problem-solving skills. My goal is to grow into a developer who can take an idea from concept to a reliable product.</p>
+          <a class="text-link" href="#contact">LET'S CREATE SOMETHING <span>↗</span></a>
+        </div>
+      </div>
+      <div class="about-stats">
+        <div class="stat reveal"><strong>03<span>+</span></strong><small>PROJECT CONCEPTS</small></div>
+        <div class="stat reveal"><strong>BCA</strong><small>ACADEMIC FOUNDATION</small></div>
+        <div class="stat reveal"><strong>∞</strong><small>THINGS TO LEARN</small></div>
+      </div>
+    </section>
+
+    <section class="skills section-shell section-pad" id="skills">
+      <div class="section-heading reveal"><span class="section-index">02 / TOOLKIT</span><span class="section-rule"></span><span class="section-note">TECHNICAL SKILLS</span></div>
+      <div class="skills-intro"><h2 class="section-title reveal">Tools of<br><span class="muted-title">the trade.</span></h2><p class="reveal">A growing toolkit for building full-stack web applications, clean interfaces and reliable backend systems.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card reveal"><span class="skill-no">01</span><div class="skill-icon">Py</div><h3>Python</h3><p>Core programming · Logic</p><div class="skill-track"><i style="--level:82%"></i></div></article>
+        <article class="skill-card reveal"><span class="skill-no">02</span><div class="skill-icon">Dj</div><h3>Django</h3><p>Web framework · Backend</p><div class="skill-track"><i style="--level:78%"></i></div></article>
+        <article class="skill-card reveal"><span class="skill-no">03</span><div class="skill-icon">H5</div><h3>HTML5</h3><p>Semantic structure</p><div class="skill-track"><i style="--level:88%"></i></div></article>
+        <article class="skill-card reveal"><span class="skill-no">04</span><div class="skill-icon">C3</div><h3>CSS3</h3><p>Responsive styling</p><div class="skill-track"><i style="--level:82%"></i></div></article>
+        <article class="skill-card reveal"><span class="skill-no">05</span><div class="skill-icon">JS</div><h3>JavaScript</h3><p>DOM · Interactions</p><div class="skill-track"><i style="--level:65%"></i></div></article>
+        <article class="skill-card reveal"><span class="skill-no">06</span><div class="skill-icon">Bs</div><h3>Bootstrap</h3><p>UI · Responsive grid</p><div class="skill-track"><i style="--level:76%"></i></div></article>
+        <article class="skill-card reveal"><span class="skill-no">07</span><div class="skill-icon">SQL</div><h3>SQLite</h3><p>Database fundamentals</p><div class="skill-track"><i style="--level:72%"></i></div></article>
+        <article class="skill-card reveal"><span class="skill-no">08</span><div class="skill-icon">Git</div><h3>Git & GitHub</h3><p>Version control</p><div class="skill-track"><i style="--level:70%"></i></div></article>
+      </div>
+      <p class="skill-disclaimer">Skill bars are editable visual estimates, not formal test scores. Adjust them to reflect your actual proficiency.</p>
+    </section>
+
+    <section class="projects section-shell section-pad" id="projects">
+      <div class="section-heading reveal"><span class="section-index">03 / SELECTED WORK</span><span class="section-rule"></span><span class="section-note">IDEAS INTO INTERFACES</span></div>
+      <div class="projects-top"><h2 class="section-title reveal">Things I've<br><span class="muted-title">been building.</span></h2><p class="reveal">A selection of learning projects and product concepts. Replace demo links and descriptions with your finished work.</p></div>
+      <div class="project-list">
+        <article class="project-card reveal">
+          <div class="project-art art-nestora"><span class="art-label">01 / BOOKING PLATFORM</span><div class="nestora-mark">n<span>.</span></div><div class="art-window"><i></i><i></i><i></i><b>Find your<br>next stay.</b><small>STAYS · VILLAS · HOMES</small></div></div>
+          <div class="project-info"><div><span class="project-type">WEB APPLICATION</span><h3>Nestora</h3><p>A vacation rental booking platform concept with property discovery, wishlist and a safety-focused experience.</p><div class="tech-list"><span>Django</span><span>Python</span><span>HTML</span><span>CSS</span><span>SQLite</span></div></div><div class="project-links"><a href="#contact" aria-label="Ask about Nestora">DETAILS ↗</a><a href="https://github.com/" target="_blank" rel="noreferrer">GITHUB ↗</a></div></div>
+        </article>
+        <article class="project-card project-reverse reveal">
+          <div class="project-art art-cardekho"><span class="art-label">02 / AUTOMOTIVE UI</span><div class="car-ui"><small>CARDEKHO / DISCOVER</small><b>Find the<br><em>right drive.</em></b><div class="car-shape">▰</div><span>NEW CARS　 USED CARS</span></div></div>
+          <div class="project-info"><div><span class="project-type">FRONTEND / DJANGO PROJECT</span><h3>CarDekho UI</h3><p>A car discovery interface concept for browsing new and used cars, with a clean layout and clear navigation.</p><div class="tech-list"><span>Django</span><span>Python</span><span>HTML</span><span>CSS</span><span>Bootstrap</span></div></div><div class="project-links"><a href="#contact">DETAILS ↗</a><a href="https://github.com/" target="_blank" rel="noreferrer">GITHUB ↗</a></div></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-art art-dashboard"><span class="art-label">03 / DATA MANAGEMENT</span><div class="dash-ui"><div class="dash-side">S<span>.</span>V</div><div class="dash-main"><small>OVERVIEW / DASHBOARD</small><b>Student<br>Management</b><div class="dash-boxes"><i></i><i></i><i></i></div><div class="dash-table"></div></div></div></div>
+          <div class="project-info"><div><span class="project-type">CRUD WEB APPLICATION</span><h3>Student Manager</h3><p>A simple student record management project concept covering create, read, update and delete operations.</p><div class="tech-list"><span>Python</span><span>Django</span><span>SQLite</span><span>HTML</span><span>CSS</span></div></div><div class="project-links"><a href="#contact">DETAILS ↗</a><a href="https://github.com/" target="_blank" rel="noreferrer">GITHUB ↗</a></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="education section-shell section-pad" id="education">
+      <div class="section-heading reveal"><span class="section-index">04 / LEARNING PATH</span><span class="section-rule"></span><span class="section-note">EDUCATION</span></div>
+      <h2 class="section-title reveal">The foundation<br><span class="muted-title">of what's next.</span></h2>
+      <div class="timeline">
+        <div class="timeline-item reveal"><span class="timeline-year">CURRENT / ADD YEAR</span><span class="timeline-dot"></span><div><h3>BCA — Bachelor of Computer Applications</h3><p>Building a foundation in computer applications, programming, databases and software development.</p><small>ADD YOUR COLLEGE NAME · INDIA</small></div></div>
+        <div class="timeline-item reveal"><span class="timeline-year">ONGOING</span><span class="timeline-dot"></span><div><h3>Python Full Stack Development</h3><p>Practising Python, Django, frontend development, database operations and version control through hands-on projects.</p><small>SELF-LEARNING / PROJECT PRACTICE</small></div></div>
+      </div>
+    </section>
+
+    <section class="services section-shell section-pad" id="services">
+      <div class="section-heading reveal"><span class="section-index">05 / WHAT I CAN DO</span><span class="section-rule"></span><span class="section-note">SERVICES</span></div>
+      <div class="services-top"><h2 class="section-title reveal">Let's make<br><span class="muted-title">it work.</span></h2><p class="reveal">Development support for ideas that need a thoughtful, functional web presence.</p></div>
+      <div class="service-list">
+        <div class="service-row reveal"><span>01</span><h3>Django Development</h3><p>Structured Django apps, models, views and database-backed features.</p><b>↗</b></div>
+        <div class="service-row reveal"><span>02</span><h3>Python Development</h3><p>Python scripting, programming fundamentals and backend logic.</p><b>↗</b></div>
+        <div class="service-row reveal"><span>03</span><h3>Responsive Websites</h3><p>Accessible layouts that adapt across desktop, tablet and mobile.</p><b>↗</b></div>
+        <div class="service-row reveal"><span>04</span><h3>Backend Development</h3><p>Database design, CRUD workflows, forms and server-side functionality.</p><b>↗</b></div>
+      </div>
+    </section>
+
+    <section class="contact section-shell section-pad" id="contact">
+      <div class="section-heading reveal"><span class="section-index">06 / CONTACT</span><span class="section-rule"></span><span class="section-note">HAVE A PROJECT IN MIND?</span></div>
+      <div class="contact-grid">
+        <div class="contact-copy reveal"><p class="eyebrow"><span class="status-dot"></span> OPEN TO CONNECT</p><h2>Let's build<br><span class="outline-text">something</span><br>meaningful<span class="accent">.</span></h2><p>Have an idea, opportunity or just want to talk about development? Send me a message.</p><div class="social-links"><a href="https://github.com/" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="https://www.instagram.com/" target="_blank" rel="noreferrer">INSTAGRAM ↗</a></div></div>
+        <div class="contact-form-wrap reveal">
+          {% if messages %}{% for message in messages %}<div class="form-alert {{ message.tags }}">{{ message }}</div>{% endfor %}{% endif %}
+          <form method="post" action="{% url 'home' %}#contact" class="contact-form">
+            {% csrf_token %}
+            <label for="{{ form.name.id_for_label }}">YOUR NAME</label>{{ form.name }}
+            {% if form.name.errors %}<small class="field-error">{{ form.name.errors|striptags }}</small>{% endif %}
+            <label for="{{ form.email.id_for_label }}">EMAIL ADDRESS</label>{{ form.email }}
+            {% if form.email.errors %}<small class="field-error">{{ form.email.errors|striptags }}</small>{% endif %}
+            <label for="{{ form.message.id_for_label }}">YOUR MESSAGE</label>{{ form.message }}
+            {% if form.message.errors %}<small class="field-error">{{ form.message.errors|striptags }}</small>{% endif %}
+            <button class="button button-primary submit-button" type="submit">Send message <span>↗</span></button>
+            <small class="form-note">Your message is saved securely in this project's SQLite database.</small>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer section-shell">
+    <a class="brand footer-brand" href="#home">S<span>.</span>V</a>
+    <p>SUMIT VISHWAKARMA<br><span>PYTHON FULL STACK DEVELOPER</span></p>
+    <div class="footer-nav"><a href="#about">ABOUT</a><a href="#projects">WORK</a><a href="#contact">CONTACT</a></div>
+    <small>© 2026 SUMIT VISHWAKARMA. BUILT WITH INTENTION.</small>
+    <a class="back-top" href="#home">BACK TO TOP ↑</a>
+  </footer>
+</body>
+</html>
